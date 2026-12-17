@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin – Recital 2026 | Symphony Music Centre</title>
+<style>
+:root{--navy:#071A36;--royal:#102B55;--gold:#D6A843;--gold-l:#F4D58A;--ivory:#F8F5EF;--ink:#16233b;--muted:#5d6a80}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 Inter,system-ui,'Segoe UI',sans-serif;color:var(--ink);background:var(--ivory)}
+header{background:var(--navy);color:#fff;padding:1rem 1.5rem;border-bottom:3px solid var(--gold);display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between}
+header h1{margin:0;font:600 1.5rem Georgia,serif;color:var(--gold-l)}header p{margin:0;color:#c9d3e6;font-size:.9rem}
+.badge{background:#fff4d6;color:#6b4e00;border:1px dashed var(--gold);border-radius:6px;padding:.15rem .6rem;font-size:.8rem}
+main{max-width:1280px;margin:0 auto;padding:1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-bottom:1.2rem}
+.card{background:var(--navy);color:#c9d3e6;border-bottom:3px solid var(--gold);border-radius:10px;padding:.9rem;text-align:center}
+.card b{display:block;font:700 1.9rem Georgia,serif;color:var(--gold-l)}
+.tabs{display:flex;gap:.4rem;margin-bottom:1rem;flex-wrap:wrap}
+.tabs button,.tool button{font:inherit;border:1px solid var(--royal);background:#fff;color:var(--royal);padding:.45rem 1rem;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:var(--gold-l);border-color:var(--navy)}
+.tool{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.8rem;align-items:center}
+.tool input,.tool select{font:inherit;padding:.45rem .7rem;border:1px solid #b8bfcc;border-radius:8px;background:#fff}
+.tool input[type=search]{min-width:240px;flex:1}
+.tool .sp{flex:1}
+.wrapt{overflow:auto;background:#fff;border:1px solid #e6dfcc;border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:760px}
+th,td{padding:.5rem .7rem;text-align:left;border-bottom:1px solid #eee7d3;vertical-align:top}
+th{position:sticky;top:0;background:var(--royal);color:#fff;font-weight:600;cursor:pointer;white-space:nowrap;user-select:none}
+th.s::after{content:" ▲"}th.s.d::after{content:" ▼"}
+tbody tr:hover{background:#fff9e8}
+td.n{color:var(--muted);width:3rem}
+.count{color:var(--muted);font-size:.9rem}
+.note{background:#fff4d6;border:1px solid var(--gold);border-radius:8px;padding:.6rem .9rem;margin:.8rem 0;font-size:.9rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.panel{background:#fff;border:1px solid #e6dfcc;border-radius:10px;padding:1rem}.panel h2{margin:0 0 .5rem;font:600 1.2rem Georgia,serif}
+.panel ul{margin:0;padding-left:1.2rem}
+.bars div{display:flex;align-items:center;gap:.5rem;margin:.25rem 0}.bars i{display:block;height:12px;background:var(--gold);border-radius:6px}
+#lock{position:fixed;inset:0;background:var(--navy);display:grid;place-items:center;z-index:10;padding:1rem}
+#lock form{background:#fff;border-top:4px solid var(--gold);border-radius:12px;padding:1.6rem;width:min(380px,100%)}
+#lock h2{margin:0 0 .3rem;font:600 1.5rem Georgia,serif}#lock p{margin:.2rem 0 1rem;color:var(--muted);font-size:.9rem}
+#lock input{width:100%;font:inherit;padding:.65rem .8rem;border:1.5px solid #b8bfcc;border-radius:8px;margin-bottom:.8rem}
+#lock button{width:100%;font:600 1rem inherit;padding:.7rem;border:0;border-radius:999px;background:linear-gradient(180deg,var(--gold-l),var(--gold));color:var(--navy);cursor:pointer}
+#lock .e{color:#b3261e;min-height:1.3em;margin:.6rem 0 0;font-size:.9rem}
+@media print{header .tool,.tabs,.tool,.noprint{display:none!important}body{background:#fff}.wrapt{overflow:visible;border:0}th{position:static;background:#ddd;color:#000}}
+</style>
+</head>
+<body>
+<div id="lock" hidden><form id="lf" autocomplete="off"><h2>Admin sign in</h2><p>Symphony Music Centre – Recital 2026</p><label for="pw" class="noprint" style="font-weight:600;font-size:.9rem">Password</label><input id="pw" type="password" autocomplete="current-password" required><button type="submit">Sign in</button><p class="e" id="le" role="alert"></p></form></div>
+<header>
+  <div><h1>Music Recital 2026 – Admin</h1><p id="meta">Loading…</p></div>
+  <span class="badge">Private · contains student names · do not publish</span>
+</header>
+<main>
+  <section class="cards" id="cards" aria-label="Summary"></section>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="perf">Performers</button>
+    <button role="tab" aria-selected="false" data-tab="stats">Statistics</button>
+    <button role="tab" aria-selected="false" data-tab="people">Guests, teachers &amp; crew</button>
+  </div>
+
+  <section id="tab-perf">
+    <div class="tool">
+      <input type="search" id="q" placeholder="Search name, song or composer…" aria-label="Search">
+      <select id="fl" aria-label="Level"><option value="">All levels</option></select>
+      <select id="fi" aria-label="Instrument"><option value="">All instruments</option></select>
+      <span class="count" id="count"></span><span class="sp"></span>
+      <button id="csv">Export CSV</button><button id="print">Print</button>
+    </div>
+    <div class="wrapt"><table id="tbl"><thead><tr>
+      <th data-k="no">No.</th><th data-k="name">Recitalist</th><th data-k="level">Level / Grade</th><th data-k="instrument">Instrument</th><th data-k="song">Song title</th><th data-k="composer">Composer / book</th>
+    </tr></thead><tbody></tbody></table></div>
+    <p class="note noprint">Data is shown exactly as typed in the source document (including spelling such as “BEGINER”). Fix mistakes in the Word file, then run <code>python tools/extract_recital.py</code> to refresh.</p>
+  </section>
+
+  <section id="tab-stats" hidden><div class="cols" id="stats"></div></section>
+  <section id="tab-people" hidden><div class="cols" id="people"></div></section>
+</main>
+<script>
+const $=(s)=>document.querySelector(s), esc=(s)=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D, rows=[], sort={k:'no',d:1};
+const LV=(l)=>{const m=l.match(/^(BEGINER|LEVEL|GRADE)\s*(\d*)/i);return (m?({BEGINER:0,LEVEL:1,GRADE:10}[m[1].toUpperCase()]+(+m[2]||0)):99)};
+const grp=(i)=>i.split(' ')[0];
+
+const b64=(s)=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function decrypt(box,pw){
+  const km=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(box.salt),iterations:box.iter,hash:'SHA-256'},km,{name:'AES-GCM',length:256},false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(box.iv)},key,b64(box.ct));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+(async()=>{
+  // Local mode (npm run serve): plain data, no login. Published mode: encrypted data + password.
+  const plain=await fetch('data/recital2026.json').catch(()=>null);
+  if(plain&&plain.ok){return init(await plain.json())}
+  const enc=await fetch('data/recital2026.enc.json').then(r=>r.ok?r.json():null).catch(()=>null);
+  if(!enc){$('#meta').textContent='No data found. Run: python tools/extract_recital.py';return}
+  $('#lock').hidden=false;$('#pw').focus();
+  $('#lf').addEventListener('submit',async(e)=>{
+    e.preventDefault();$('#le').textContent='Checking…';
+    try{const d=await decrypt(enc,$('#pw').value);$('#pw').value='';$('#lock').hidden=true;init(d)}
+    catch{$('#le').textContent='Incorrect password.'}
+  });
+})();
+
+function init(d){
+  D=d; rows=d.performers.map((p,i)=>({...p,no:i+1,ins:grp(p.instrument)}));
+  $('#meta').textContent=`${d.date} · ${d.time} · ${d.venue}`;
+  const ins=count(rows,'ins');
+  $('#cards').innerHTML=[[rows.length,'Performers'],[d.teachers.length,'Teachers'],[d.crewTotal,'Crew'],[d.documentTotals.grandTotal,'Total in document']].map(([n,l])=>`<div class="card"><b>${n}</b>${l}</div>`).join('');
+  const lv=[...new Set(rows.map(r=>r.level))].sort((a,b)=>LV(a)-LV(b));
+  $('#fl').innerHTML+=lv.map(l=>`<option>${esc(l)}</option>`).join('');
+  $('#fi').innerHTML+=Object.keys(ins).map(l=>`<option>${esc(l)}</option>`).join('');
+  ['#q','#fl','#fi'].forEach(s=>$(s).addEventListener('input',render));
+  document.querySelectorAll('th').forEach(th=>th.addEventListener('click',()=>{const k=th.dataset.k;sort=sort.k===k?{k,d:-sort.d}:{k,d:1};render()}));
+  document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));['perf','stats','people'].forEach(t=>$('#tab-'+t).hidden=t!==b.dataset.tab)}));
+  $('#csv').onclick=csv;$('#print').onclick=()=>print();
+  render();stats();people();
+}
+function count(a,k){return a.reduce((o,r)=>(o[r[k]]=(o[r[k]]||0)+1,o),{})}
+function view(){
+  const q=$('#q').value.trim().toLowerCase(),fl=$('#fl').value,fi=$('#fi').value;
+  let v=rows.filter(r=>(!fl||r.level===fl)&&(!fi||r.ins===fi)&&(!q||[r.name,r.song,r.composer].join(' ').toLowerCase().includes(q)));
+  const k=sort.k,f=k==='level'?LV:(x)=>x;
+  v.sort((a,b)=>{const x=f(k==='level'?a.level:a[k]),y=f(k==='level'?b.level:b[k]);return (typeof x==='number'?x-y:String(x).localeCompare(String(y),undefined,{numeric:true}))*sort.d});
+  return v;
+}
+function render(){
+  const v=view();
+  $('#tbl tbody').innerHTML=v.map(r=>`<tr><td class="n">${r.no}</td><td>${esc(r.name)}</td><td>${esc(r.level)}</td><td>${esc(r.instrument)}</td><td>${esc(r.song)}</td><td>${esc(r.composer)}</td></tr>`).join('')||'<tr><td colspan="6">No matching performers.</td></tr>';
+  $('#count').textContent=`${v.length} of ${rows.length} shown`;
+  document.querySelectorAll('th').forEach(th=>{th.className=th.dataset.k===sort.k?'s'+(sort.d<0?' d':''):''});
+}
+function bars(o,total){const m=Math.max(...Object.values(o));return `<div class="bars">${Object.entries(o).map(([k,n])=>`<div><span style="min-width:8.5rem">${esc(k)}</span><i style="width:${Math.max(4,n/m*180)}px"></i><b>${n}</b></div>`).join('')}</div>`}
+function stats(){
+  const lv=count(rows.map(r=>({l:r.level.replace(/\s*\d+$/,'')+(r.level.match(/\d+$/)?' '+r.level.match(/\d+$/)[0]:'')})),'l');
+  const lvs=Object.fromEntries(Object.entries(lv).sort((a,b)=>LV(a[0])-LV(b[0])));
+  const insO=count(rows,'ins');
+  $('#stats').innerHTML=`<div class="panel"><h2>By instrument</h2>${bars(insO)}</div><div class="panel"><h2>By level / grade</h2>${bars(lvs)}</div></div>`;
+}
+function people(){
+  $('#people').innerHTML=`<div class="panel"><h2>Other guests</h2><ul>${D.otherGuests.map(g=>`<li>${esc(g.name)} – ${esc(g.paidAmount)} · ${esc(g.count)} guest(s)${g.note?' · '+esc(g.note):''}</li>`).join('')}</ul></div>
+  <div class="panel"><h2>Music teachers (${D.teachers.length})</h2><ul>${D.teachers.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>
+  <div class="panel"><h2>Crew (${D.crewTotal})</h2><ul>${D.crew.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>VIP entourage: ${D.vipEntourage}</p></div>`;
+}
+function csv(){
+  const h=['No','Recitalist','Level/Grade','Instrument','Song title','Composer/Book'];
+  const q=(s)=>'"'+String(s??'').replace(/"/g,'""')+'"';
+  const t=[h.map(q).join(',')].concat(view().map(r=>[r.no,r.name,r.level,r.instrument,r.song,r.composer].map(q).join(','))).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+t],{type:'text/csv'}));a.download='recital-2026-performers.csv';a.click();
+}
+</script>
+</body>
+</html>
