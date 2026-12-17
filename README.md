@@ -25,5 +25,5 @@ A server-side endpoint can replace this in Phase 2 without changing the page.
 
 ## Missing information (shown as gold "to be confirmed" tags on the site)
 Address, telephone, WhatsApp, email, operating hours, map, social links, domain name; founding year/history,
-mission, vision, values; fees; per-programme age ranges, syllabus, exam affiliations; teacher profiles/photos/qualifications
-(only the Director, Amilia Binti Bujang, is named, from the certificates); confirmation that Music Theory and Ensemble are currently offered (taken from the promotional poster); testimonials; real event photographs.
+mission, vision, values; fees; per-programme age ranges, syllabus, exam affiliations; teacher qualifications and experience
+(only the Director, Amilia Binti Bujang, is named, from the certificates); testimonials; real event photographs.

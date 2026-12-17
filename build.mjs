@@ -24,8 +24,17 @@ const programmes = [
   { id: 'violin', icon: '🎻', name: 'Violin', verified: `${S.violin} violinists performed at Music Recital 2026.`, blurb: 'Learn to produce a beautiful tone and play in tune, building towards solo and ensemble playing.', goals: ['Develop posture, bow hold and tone', 'Play in tune and in time', 'Perform simple pieces for an audience'], skills: ['Intonation', 'Bowing', 'Ear training', 'Stage presence'] },
   { id: 'ukulele', icon: '🎸', name: 'Ukulele', verified: `${S.ukulele} ukulele players, including a duet, performed at Music Recital 2026.`, blurb: 'A fun, friendly instrument for learning chords, strumming and singing along.', goals: ['Learn chords and strumming patterns', 'Play favourite songs and melodies', 'Perform solo or in a duet'], skills: ['Chords', 'Rhythm', 'Coordination', 'Playing with others'] },
   { id: 'vocal', icon: '🎤', name: 'Vocal', verified: `${S.vocal} vocalists performed at Music Recital 2026.`, blurb: 'Discover your voice, from breathing and pitch to singing with confidence on stage.', goals: ['Develop breath support and pitch', 'Sing songs with expression', 'Build confidence performing for an audience'], skills: ['Breathing', 'Pitch', 'Expression', 'Stage presence'] },
-  { id: 'theory', icon: '𝄞', name: 'Music Theory', verified: null, blurb: 'Understand the language of music, which supports every instrument you play.', goals: ['Read and write musical notation', 'Understand rhythm, keys and scales', 'Connect theory with practical playing'], skills: ['Notation', 'Scales & keys', 'Rhythm', 'Listening'] },
-  { id: 'ensemble', icon: '🎼', name: 'Ensemble & Performance', verified: `Group and duet items, including a ukulele duet, featured in Music Recital 2026.`, blurb: 'Learn to listen, blend and perform together on stage.', goals: ['Play and sing together with others', 'Build stage confidence', 'Prepare for recitals'], skills: ['Teamwork', 'Listening', 'Stagecraft', 'Confidence'] },
+];
+
+const teachers = [
+  { n: 'Amilia Binti Bujang', r: 'Director and Music Teacher', f: 'amilia-bujang', dir: true },
+  { n: 'Dedriana Ann Samuel', r: 'Music Teacher', f: 'dedriana-ann-samuel' },
+  { n: 'Abby Edriana Samuel', r: 'Music Teacher', f: 'abby-edriana-samuel' },
+  { n: 'Angela Chungan', r: 'Music Teacher', f: 'angela-chungan' },
+  { n: 'Jesy Vionie Omer Juman', r: 'Music Teacher', f: 'jesy-vionie-omer-juman' },
+  { n: 'Bibie Gloria Touni', r: 'Music Teacher', f: 'bibie-gloria-touni' },
+  { n: 'Cherryl Ann James', r: 'Music Teacher', f: 'cherryl-ann-james' },
+  { n: 'Maxliana Ewynda Sewin', r: 'Music Teacher', f: 'maxliana-ewynda-sewin' },
 ];
 
 const gallery = [
@@ -226,7 +235,7 @@ ${ctaBand}`,
 /* ---------------- PROGRAMMES ---------------- */
 pages['programmes.html'] = {
   title: 'Music Programmes – Piano, Violin, Ukulele & Vocal | Symphony Music Centre Tamparuli',
-  desc: 'Explore music programmes at Symphony Music Centre, Tamparuli: piano, violin, ukulele, vocal, music theory and ensemble performance for all ages.',
+  desc: 'Explore music programmes at Symphony Music Centre, Tamparuli: piano, violin, ukulele and vocal lessons for all ages.',
   body: `${pageHead('Programmes', 'Our Music Programmes', 'Lessons for children, teens and adults, with a clear pathway from first lesson to recital stage.')}
 <section class="section"><div class="wrap narrow center">
   <h2 class="serif">Learning pathway</h2>
@@ -251,11 +260,8 @@ pages['instructors.html'] = {
   desc: 'Meet the music teachers at Symphony Music Centre in Tamparuli, Sabah, led by Director and Music Teacher Amilia Binti Bujang.',
   body: `${pageHead('Instructors', 'Our Instructors', `A team of ${S.teachers} music teachers guiding students from their first lesson to the recital stage.`)}
 <section class="section"><div class="wrap">
-  <div class="cards three">
-    <article class="card person"><div class="avatar" aria-hidden="true">${cfg.director.split(' ').filter((w) => /^[A-Z]/.test(w) && w !== 'Binti')[0][0]}</div><h3 class="serif">${cfg.director}</h3><p class="role">Director and Music Teacher</p><p>${PH('Instrument speciality, qualifications and experience to be provided.')}</p></article>
-    ${Array.from({ length: 2 }, () => `<article class="card person"><div class="avatar" aria-hidden="true">♪</div><h3 class="serif">${PH('Teacher name')}</h3><p class="role">Music Teacher</p><p>${PH('Profile, qualifications and photograph to be provided with the teacher’s consent.')}</p></article>`).join('')}
-  </div>
-  <p class="center muted">Symphony Music Centre currently has ${S.teachers} music teachers. Individual profiles will be added once credentials and permission to publish are confirmed.</p>
+  <div class="team">${teachers.map((t) => `<article class="card person${t.dir ? ' dir' : ''}"><img src="assets/img/teachers/${t.f}.webp" width="480" height="720" alt="${t.n}, ${t.r}, Symphony Music Centre" loading="lazy"><h3 class="serif">${t.n}</h3><p class="role">${t.r}</p></article>`).join('')}</div>
+  <p class="center muted">Qualifications and teaching backgrounds will be added soon.</p>
 </div></section>
 ${ctaBand}`,
 };

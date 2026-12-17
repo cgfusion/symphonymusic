@@ -84,7 +84,7 @@ nav a[aria-current]::after{content:"";position:absolute;left:.75rem;right:.75rem
 
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
-.cards.six{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.cards.six{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .center .lead,.head .lead{margin-inline:auto}
 .cards.three{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .card{background:#fff;border:1px solid #e6dfcc;border-radius:var(--r);padding:1.7rem;box-shadow:0 6px 24px rgba(7,26,54,.06);text-decoration:none;color:var(--ink);transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
@@ -164,3 +164,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:3px sol
 /* reveal */
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.4rem;margin-bottom:1.5rem}
+.card.person{padding:.8rem .8rem 1.2rem}.card.person img{border-radius:10px;margin-bottom:.9rem;width:100%;height:auto}
+.card.person.dir{grid-column:1/-1;max-width:340px;margin-inline:auto;border:2px solid var(--gold)}
