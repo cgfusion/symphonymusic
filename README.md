@@ -27,3 +27,10 @@ A server-side endpoint can replace this in Phase 2 without changing the page.
 Address, telephone, WhatsApp, email, operating hours, map, social links, domain name; founding year/history,
 mission, vision, values; fees; per-programme age ranges, syllabus, exam affiliations; teacher qualifications and experience
 (only the Director, Amilia Binti Bujang, is named, from the certificates); testimonials; real event photographs.
+
+## Admin page (Recital 2026) – password protected, no database
+- Local (no login): `npm run serve` then http://localhost:8080/admin/
+- Published with a password: `python tools/extract_recital.py` (if the Word file changed), then `npm run admin:build`
+  (asks you for a password, min 12 characters), then commit and push `site/admin/`. Live at /admin/.
+  The student data is encrypted in the browser-readable file with AES-256-GCM; only the password opens it.
+  Use a long passphrase. Changing the password = run `npm run admin:build` again and push.
