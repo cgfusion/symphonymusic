@@ -22,8 +22,8 @@ const nav = [
 const programmes = [
   { id: 'piano', icon: '🎹', name: 'Piano', verified: `Piano was the instrument of ${S.piano} of the ${S.recitalPerformers} performers at Music Recital 2026, from Level 1 to Grade 6.`, blurb: 'Build a strong foundation at the keyboard, from first notes to confident recital performance.', goals: ['Read music and play with a steady pulse', 'Develop hand coordination and technique', 'Perform pieces with expression at recitals'], skills: ['Note reading', 'Rhythm', 'Technique', 'Performance confidence'] },
   { id: 'violin', icon: '🎻', name: 'Violin', verified: `${S.violin} violinists performed at Music Recital 2026.`, blurb: 'Learn to produce a beautiful tone and play in tune, building towards solo and ensemble playing.', goals: ['Develop posture, bow hold and tone', 'Play in tune and in time', 'Perform simple pieces for an audience'], skills: ['Intonation', 'Bowing', 'Ear training', 'Stage presence'] },
-  { id: 'guitar', icon: '🎸', name: 'Guitar', verified: null, blurb: 'Explore chords, melodies and rhythm on the guitar.', goals: ['Learn chords and strumming patterns', 'Play melodies and accompaniments', 'Build the confidence to play with others'], skills: ['Chords', 'Rhythm', 'Coordination', 'Accompaniment'] },
-  { id: 'flute', icon: '🪈', name: 'Flute', verified: null, blurb: 'Develop breath control, tone and musical phrasing on the flute.', goals: ['Develop breath support and tone', 'Learn fingering and note reading', 'Play expressive melodies'], skills: ['Breath control', 'Tone', 'Phrasing', 'Note reading'] },
+  { id: 'ukulele', icon: '🎸', name: 'Ukulele', verified: `${S.ukulele} ukulele players, including a duet, performed at Music Recital 2026.`, blurb: 'A fun, friendly instrument for learning chords, strumming and singing along.', goals: ['Learn chords and strumming patterns', 'Play favourite songs and melodies', 'Perform solo or in a duet'], skills: ['Chords', 'Rhythm', 'Coordination', 'Playing with others'] },
+  { id: 'vocal', icon: '🎤', name: 'Vocal', verified: `${S.vocal} vocalists performed at Music Recital 2026.`, blurb: 'Discover your voice, from breathing and pitch to singing with confidence on stage.', goals: ['Develop breath support and pitch', 'Sing songs with expression', 'Build confidence performing for an audience'], skills: ['Breathing', 'Pitch', 'Expression', 'Stage presence'] },
   { id: 'theory', icon: '𝄞', name: 'Music Theory', verified: null, blurb: 'Understand the language of music, which supports every instrument you play.', goals: ['Read and write musical notation', 'Understand rhythm, keys and scales', 'Connect theory with practical playing'], skills: ['Notation', 'Scales & keys', 'Rhythm', 'Listening'] },
   { id: 'ensemble', icon: '🎼', name: 'Ensemble & Performance', verified: `Group and duet items, including a ukulele duet, featured in Music Recital 2026.`, blurb: 'Learn to listen, blend and perform together on stage.', goals: ['Play and sing together with others', 'Build stage confidence', 'Prepare for recitals'], skills: ['Teamwork', 'Listening', 'Stagecraft', 'Confidence'] },
 ];
@@ -148,7 +148,7 @@ pages['index.html'] = {
 
 <section class="section ivory"><div class="wrap">
   <div class="center head"><p class="eyebrow dark">Programmes</p><h2 class="serif">Our Music Programmes</h2><p class="lead dark">Lessons for children, teens and adults.</p></div>
-  <div class="cards">${programmes.map((p) => `<a class="card prog" href="programmes.html#${p.id}"><span class="ico" aria-hidden="true">${p.icon}</span><h3 class="serif">${p.name}</h3><p>${p.blurb}</p></a>`).join('')}</div>
+  <div class="cards six">${programmes.map((p) => `<a class="card prog" href="programmes.html#${p.id}"><span class="ico" aria-hidden="true">${p.icon}</span><h3 class="serif">${p.name}</h3><p>${p.blurb}</p></a>`).join('')}</div>
 </div></section>
 
 <section class="section navy"><div class="wrap">
@@ -225,8 +225,8 @@ ${ctaBand}`,
 
 /* ---------------- PROGRAMMES ---------------- */
 pages['programmes.html'] = {
-  title: 'Music Programmes – Piano, Violin & More | Symphony Music Centre Tamparuli',
-  desc: 'Explore music programmes at Symphony Music Centre, Tamparuli: piano, violin, guitar, flute, music theory and ensemble performance for all ages.',
+  title: 'Music Programmes – Piano, Violin, Ukulele & Vocal | Symphony Music Centre Tamparuli',
+  desc: 'Explore music programmes at Symphony Music Centre, Tamparuli: piano, violin, ukulele, vocal, music theory and ensemble performance for all ages.',
   body: `${pageHead('Programmes', 'Our Music Programmes', 'Lessons for children, teens and adults, with a clear pathway from first lesson to recital stage.')}
 <section class="section"><div class="wrap narrow center">
   <h2 class="serif">Learning pathway</h2>
@@ -241,7 +241,7 @@ ${programmes.map((p, i) => `<section class="section ${i % 2 ? '' : 'ivory'}" id=
   <h3 class="serif">Fees &amp; schedule</h3><p>${PH('To be confirmed')}</p>
   <a class="btn btn-gold" href="contact.html?programme=${p.id}#enquire">Enquire about ${p.name}</a></div>
 </div></section>`).join('')}
-<section class="section"><div class="wrap narrow center"><p class="muted">Programme descriptions are introductory. Syllabus, examination affiliations and class formats will be added once confirmed by the centre. Ukulele and vocal items were also performed at Music Recital 2026; please ask us about availability.</p></div></section>
+<section class="section"><div class="wrap narrow center"><p class="muted">Programme descriptions are introductory. Syllabus, examination affiliations and class formats will be added once confirmed by the centre.</p></div></section>
 ${ctaBand}`,
 };
 
