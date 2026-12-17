@@ -139,7 +139,7 @@ pages['index.html'] = {
       <p class="eyebrow">Music Centre · Tamparuli, Sabah</p>
       <h1 class="serif">Symphony Music Centre</h1>
       <p class="tagline serif">${cfg.tagline}</p>
-      <p class="lead">A welcoming home for music education in Tamparuli, where students of all ages learn, perform and grow with qualified instructors and a clear learning path.</p>
+      <p class="lead">A welcoming home for music education in Tamparuli, where students of all ages learn, perform and grow with dedicated music teachers and a clear learning path.</p>
       <div class="actions"><a class="btn btn-gold" href="contact.html#enquire">Enquire Now</a><a class="btn btn-ghost-light" href="programmes.html">Explore Our Programmes</a></div>
     </div>
     <div class="hero-logo"><div class="logo-badge"><img src="assets/img/logo-512.webp" width="512" height="556" alt="Symphony Music Centre official logo: a keyboard arch, grand piano and violin"></div></div>
@@ -163,7 +163,7 @@ pages['index.html'] = {
 <section class="section navy"><div class="wrap">
   <div class="center head"><p class="eyebrow">Why Choose Us</p><h2 class="serif">Why families choose Symphony</h2></div>
   <div class="cards four">
-    <div class="card dark"><h3 class="serif">Qualified instructors</h3><p>A dedicated team of ${S.teachers} music teachers led by our Director.</p></div>
+    <div class="card dark"><h3 class="serif">Dedicated teachers</h3><p>A dedicated team of ${S.teachers} music teachers led by our Director.</p></div>
     <div class="card dark"><h3 class="serif">Structured learning path</h3><p>Progress from Beginner through Levels 1–3 and Grades 1–6.</p></div>
     <div class="card dark"><h3 class="serif">Recitals &amp; performance</h3><p>Every student is encouraged to perform and build stage confidence.</p></div>
     <div class="card dark"><h3 class="serif">Certificates &amp; achievement</h3><p>Performers are recognised with a Certificate of Achievement.</p></div>
