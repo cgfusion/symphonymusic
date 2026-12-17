@@ -1,0 +1,28 @@
+{
+  "name": "Symphony Music Centre",
+  "tagline": "Growing Through Music",
+  "location": "Tamparuli, Sabah, Malaysia",
+  "siteUrl": "https://www.example.com",
+  "_note": "Fill in the null values below once confirmed. Pages, footer, form and structured data update on the next `npm run build`.",
+  "phone": "017-352 3597",
+  "whatsapp": "60173523597",
+  "email": "amiliasymphony65@gmail.com",
+  "address": "1st Floor, Lot 18, Block C Tamparuli Point, 89257 Tamparuli, Sabah",
+  "hours": "Monday – Friday: 2:00 p.m. – 6:00 p.m.<br>Saturday: Closed<br>Sunday: 9:00 a.m. – 6:00 p.m.",
+  "mapEmbedUrl": "https://maps.google.com/maps?q=Tamparuli%20Point%2C%2089257%20Tamparuli%2C%20Sabah&output=embed",
+  "social": {
+    "facebook": null,
+    "instagram": null,
+    "youtube": null,
+    "tiktok": null
+  },
+  "director": "Amilia Binti Bujang",
+  "stats": {
+    "recitalPerformers": 125,
+    "piano": 111,
+    "violin": 8,
+    "vocal": 3,
+    "ukulele": 3,
+    "teachers": 7
+  }
+}
