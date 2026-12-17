@@ -2,7 +2,7 @@
   "name": "Symphony Music Centre",
   "tagline": "Growing Through Music",
   "location": "Tamparuli, Sabah, Malaysia",
-  "siteUrl": "https://www.example.com",
+  "siteUrl": "https://cgfusion.github.io/symphonymusic",
   "_note": "Fill in the null values below once confirmed. Pages, footer, form and structured data update on the next `npm run build`.",
   "phone": "017-352 3597",
   "whatsapp": "60173523597",
